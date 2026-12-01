@@ -1,0 +1,9 @@
+Naziv;Matična številka;Davčna številka;Naslov;Pošta;Občina;SKD;Telefon;E-pošta;Spletna stran
+TEST Gostilna Testna d.o.o.;9990001000;SI99900011;Testna ulica 1;1000 Ljubljana;Ljubljana;56.101;01 234 56 70;;http://127.0.0.1:4010/old
+TEST Frizerski salon Primer s.p.;9990002000;;Primerna cesta 5;2000 Maribor;Maribor;96.020;;info@primer.test;127.0.0.1:4010/redirect
+TEST Avtoservis Brez Strani s.p.;9990003000;;Delavska 3;3000 Celje;Celje;45.200;03 555 12 12;;
+TEST Elektro Nedosegljiv d.o.o.;9990004000;;Industrijska 9;4000 Kranj;Kranj;43.210;;;http://127.0.0.1:4010/gone
+TEST Gostilna Testna d.o.o.;9990001000;;Podvojena 1;1000 Ljubljana;Ljubljana;56.101;;;
+TEST Kavarna Dvojnik;;;Trg 2;6000 Koper;Koper;56.300;;;
+TEST Kavarna Dvojnik;;;Trg 2b;6000 Koper;Koper;56.300;;;
+;;;;;;;;;
