@@ -1,0 +1,46 @@
+{
+  "name": "weblead-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "node scripts/migrate.mjs",
+    "test:e2e": "node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.16",
+    "@supabase/ssr": "0.6.1",
+    "@supabase/supabase-js": "2.49.4",
+    "clsx": "2.1.1",
+    "lucide-react": "0.468.0",
+    "next": "15.5.29",
+    "papaparse": "5.5.3",
+    "playwright-core": "1.63.0",
+    "postgres": "3.4.10",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "recharts": "2.15.4",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/papaparse": "5.3.16",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "autoprefixer": "10.4.21",
+    "eslint": "9.29.0",
+    "eslint-config-next": "15.5.29",
+    "postcss": "8.5.6",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.8.3"
+  },
+  "overrides": {
+    "recharts": {
+      "react-is": "19.1.10"
+    }
+  }
+}
